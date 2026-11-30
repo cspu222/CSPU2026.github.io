@@ -251,3 +251,10 @@ footer p {
     background: var(--green);
     color: black;
 }
+
+.logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 50%;
+}
