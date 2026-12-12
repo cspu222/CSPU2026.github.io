@@ -258,3 +258,10 @@ footer p {
   object-fit: contain;
   border-radius: 50%;
 }
+
+<a class="brand" href="#home">
+    <img
+      src="./file_00000000f74c8211ac60270783b38198.png"
+      alt="CSPU Logo"
+      class="logo-img">
+</a>
